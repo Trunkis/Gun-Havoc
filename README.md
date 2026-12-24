@@ -1,6 +1,7 @@
 # Gun Havoc
-Makes mobs be able to attack you and other mobs with guns in Minecraft: Java Edition. Supports 26.4, older versions havent been tested.
 ![Player getting shot at by tons of mobs.](https://github.com/user-attachments/assets/63008b8f-c530-4b11-83f3-b103a5b714cc)
+----
+Makes mobs be able to attack you and other mobs with guns in Minecraft: Java Edition. Supports 26.4, older versions havent been tested.
 
 ## What does this even do?
 Gun Havoc is a separated part from [Plate Havoc](https://github.com/Mobberode/Plate-Havoc) as a "Chaos Curse" where all mobs are automatically equipped with weapons (Assult Rifiles, Pistols, Shotguns and Sniper Rifiles) with very limited ammo, but this time now in regular worlds.
