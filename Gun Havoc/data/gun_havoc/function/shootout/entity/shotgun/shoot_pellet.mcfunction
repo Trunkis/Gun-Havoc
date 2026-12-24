@@ -1,0 +1,1 @@
+$execute anchored eyes positioned ^ ^ ^ facing entity @e[x=0,tag=gun_havoc.shootout.target,type=!#gun_havoc:non_living] eyes rotated ~$(horizontal) ~$(vertical) summon marker run function gun_havoc:shootout/entity/shotgun/init_projectile

@@ -1,0 +1,2 @@
+$execute store result storage gun_havoc:temp temp.horizontal float 0.008 run random value -$(value)..$(value)
+$execute store result storage gun_havoc:temp temp.vertical float 0.008 run random value -$(value)..$(value)

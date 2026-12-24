@@ -1,0 +1,21 @@
+{
+  "type": "set_name",
+  "entity": "this",
+  "name": [
+    "",
+    "(",
+    {
+      "score": {
+        "objective": "gun_havoc.motion_snipers_sniper.cooldown",
+        "name": "@s"
+      },
+      "color": "#cccccc"
+    },
+    ") ",
+    {
+      "text": "Motion Sniper's Sniper",
+      "color": "red"
+    }
+  ],
+  "target": "item_name"
+}

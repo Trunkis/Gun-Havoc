@@ -1,0 +1,9 @@
+{
+  "parent": "gun_havoc:root",
+  "criteria": {
+    "req":{
+        "trigger": "using_item",
+        "conditions": {"item":{"predicates":{"minecraft:custom_data":{"gun_havoc":"ak47"}}}}
+    }
+  }
+}

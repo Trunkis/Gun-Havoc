@@ -1,0 +1,2 @@
+function gun_havoc:ak47/loop
+function gun_havoc:motion_snipers_sniper/loop

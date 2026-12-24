@@ -1,0 +1,38 @@
+{
+  "type": "set_name",
+  "entity": "this",
+  "name": [
+    "",
+    "(",
+    {
+      "score": {
+        "objective": "gun_havoc.ak47.cooldown",
+        "name": "@s"
+      },
+      "color": "#cccccc"
+    },
+    ") ",
+    {
+      "text": "AK-47",
+      "color": "gold"
+    },
+    " (",
+    {
+      "score": {
+        "objective": "gun_havoc.ak47.rounds",
+        "name": "@s"
+      },
+      "color": "yellow"
+    },
+    "|",
+        {
+      "score": {
+        "objective": "gun_havoc.ak47.mags",
+        "name": "@s"
+      },
+      "color": "yellow"
+    },
+    ")"
+  ],
+  "target": "item_name"
+}
